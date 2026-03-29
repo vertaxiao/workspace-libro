@@ -1,3 +1,6 @@
+# Book knowledge base (regenerable via libro_ingest.py)
+books/
+
 # Book source files (large, not version-controlled)
 *.pdf
 *.epub
