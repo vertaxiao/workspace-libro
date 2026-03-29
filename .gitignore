@@ -1,0 +1,15 @@
+# Book source files (large, not version-controlled)
+*.pdf
+*.epub
+*.mobi
+*.azw
+*.azw3
+
+# ChromaDB vector stores (binary, regenerable via libro_ingest.py)
+books/*/chroma/
+
+# OpenClaw session state
+.openclaw/
+
+# Temp download dirs
+libro_dl_*/

@@ -1,0 +1,236 @@
+{
+  "title": "Agentic Design Patterns",
+  "author": "Various",
+  "slug": "agentic_design_patterns",
+  "source_file": "/private/tmp/agentic_patterns.pdf",
+  "ingested_at": "2026-03-29T15:00:10.543488",
+  "chapter_count": 45,
+  "word_count": 117829,
+  "chapters": [
+    {
+      "index": 0,
+      "title": "Chapter 1: Prompt Chaining (code), 12 pages [final, last read done, code ok]",
+      "file": "00_chapter_1_prompt_chaining_code_12_pages_final_last_read_done.md"
+    },
+    {
+      "index": 1,
+      "title": "Chapter 2: Routing (code), 13 pages [fina, last read done, code ok]",
+      "file": "01_chapter_2_routing_code_13_pages_fina_last_read_done_code_ok.md"
+    },
+    {
+      "index": 2,
+      "title": "Chapter 3: Parallelization (code), 15 pages [final, last read done, code okl]",
+      "file": "02_chapter_3_parallelization_code_15_pages_final_last_read_done.md"
+    },
+    {
+      "index": 3,
+      "title": "Chapter 4: Reflection (code), 13 pages [final, last read done, code okl]",
+      "file": "03_chapter_4_reflection_code_13_pages_final_last_read_done_code.md"
+    },
+    {
+      "index": 4,
+      "title": "Chapter 5: Tool Use (code), 20 pages [final, last read done, code ok]",
+      "file": "04_chapter_5_tool_use_code_20_pages_final_last_read_done_code_o.md"
+    },
+    {
+      "index": 5,
+      "title": "Chapter 6: Planning (code), 13 pages [final, last read done, code ok]",
+      "file": "05_chapter_6_planning_code_13_pages_final_last_read_done_code_o.md"
+    },
+    {
+      "index": 6,
+      "title": "Chapter 7: Multi-Agent (code), 17 pages [final,  last read done, code ok], 121",
+      "file": "06_chapter_7_multi_agent_code_17_pages_final_last_read_done_cod.md"
+    },
+    {
+      "index": 7,
+      "title": "Part Two (Total: 61 pages)",
+      "file": "07_part_two_total_61_pages.md"
+    },
+    {
+      "index": 8,
+      "title": "Chapter 8: Memory Management (code), 21 pages [final, last read done, code ok]",
+      "file": "08_chapter_8_memory_management_code_21_pages_final_last_read_do.md"
+    },
+    {
+      "index": 9,
+      "title": "Chapter 9: Learning and Adaptation (code), 12 pages [final, last read done, code ok]",
+      "file": "09_chapter_9_learning_and_adaptation_code_12_pages_final_last_r.md"
+    },
+    {
+      "index": 10,
+      "title": "Part Three (Total: 34 pages)",
+      "file": "10_part_three_total_34_pages.md"
+    },
+    {
+      "index": 11,
+      "title": "Part Four (Total: 114 pages)",
+      "file": "11_part_four_total_114_pages.md"
+    },
+    {
+      "index": 12,
+      "title": "Chapter 1: Prompt Chaining",
+      "file": "12_chapter_1_prompt_chaining.md"
+    },
+    {
+      "index": 13,
+      "title": "Chapter 2: Routing",
+      "file": "13_chapter_2_routing.md"
+    },
+    {
+      "index": 14,
+      "title": "Chapter 3: Parallelization",
+      "file": "14_chapter_3_parallelization.md"
+    },
+    {
+      "index": 15,
+      "title": "Chapter 4: Reflection",
+      "file": "15_chapter_4_reflection.md"
+    },
+    {
+      "index": 16,
+      "title": "Chapter 5: Tool Use (Function Calling)",
+      "file": "16_chapter_5_tool_use_function_calling.md"
+    },
+    {
+      "index": 17,
+      "title": "Chapter 6: Planning",
+      "file": "17_chapter_6_planning.md"
+    },
+    {
+      "index": 18,
+      "title": "Chapter 7: Multi-Agent Collaboration",
+      "file": "18_chapter_7_multi_agent_collaboration.md"
+    },
+    {
+      "index": 19,
+      "title": "Chapter 8: Memory Management",
+      "file": "19_chapter_8_memory_management.md"
+    },
+    {
+      "index": 20,
+      "title": "Chapter 9: Learning and Adaptation",
+      "file": "20_chapter_9_learning_and_adaptation.md"
+    },
+    {
+      "index": 21,
+      "title": "Chapter 10: Model Context Protocol",
+      "file": "21_chapter_10_model_context_protocol.md"
+    },
+    {
+      "index": 22,
+      "title": "part of a discoverable Python package for the Agent Development Kit (ADK). This file",
+      "file": "22_part_of_a_discoverable_python_package_for_the_agent_developm.md"
+    },
+    {
+      "index": 23,
+      "title": "Chapter 11: Goal Setting and Monitoring",
+      "file": "23_chapter_11_goal_setting_and_monitoring.md"
+    },
+    {
+      "index": 24,
+      "title": "Chapter 12: Exception Handling and",
+      "file": "24_chapter_12_exception_handling_and.md"
+    },
+    {
+      "index": 25,
+      "title": "Chapter 13: Human-in-the-Loop",
+      "file": "25_chapter_13_human_in_the_loop.md"
+    },
+    {
+      "index": 26,
+      "title": "Chapter 14: Knowledge Retrieval (RAG)",
+      "file": "26_chapter_14_knowledge_retrieval_rag.md"
+    },
+    {
+      "index": 27,
+      "title": "Chapter 15: Inter-Agent Communication",
+      "file": "27_chapter_15_inter_agent_communication.md"
+    },
+    {
+      "index": 28,
+      "title": "Chapter 16: Resource-Aware",
+      "file": "28_chapter_16_resource_aware.md"
+    },
+    {
+      "index": 29,
+      "title": "Chapter 17: Reasoning Techniques",
+      "file": "29_chapter_17_reasoning_techniques.md"
+    },
+    {
+      "index": 30,
+      "title": "Chapter 18: Guardrails/Safety Patterns",
+      "file": "30_chapter_18_guardrailssafety_patterns.md"
+    },
+    {
+      "index": 31,
+      "title": "Chapter 19: Evaluation and Monitoring",
+      "file": "31_chapter_19_evaluation_and_monitoring.md"
+    },
+    {
+      "index": 32,
+      "title": "part of integration tests by calling AgentEvaluator.evaluate, specifying the agent",
+      "file": "32_part_of_integration_tests_by_calling_agentevaluatorevaluate_.md"
+    },
+    {
+      "index": 33,
+      "title": "Chapter 20: Prioritization",
+      "file": "33_chapter_20_prioritization.md"
+    },
+    {
+      "index": 34,
+      "title": "Chapter 21: Exploration and Discovery",
+      "file": "34_chapter_21_exploration_and_discovery.md"
+    },
+    {
+      "index": 35,
+      "title": "Chapter 4: Reflection, Chapter 5: Tool Use, Chapter 7: Multi-Agent Collaboration,",
+      "file": "35_chapter_4_reflection_chapter_5_tool_use_chapter_7_multi_agen.md"
+    },
+    {
+      "index": 36,
+      "title": "Chapter 8: Memory Management, Chapter 12: Exception Handling and Recovery,",
+      "file": "36_chapter_8_memory_management_chapter_12_exception_handling_an.md"
+    },
+    {
+      "index": 37,
+      "title": "Chapter 13: Human-in-the-Loop, Chapter 15: Inter-Agent Communication (A2A), Chapter",
+      "file": "37_chapter_13_human_in_the_loop_chapter_15_inter_agent_communic.md"
+    },
+    {
+      "index": 38,
+      "title": "Chapter 4: Reflection, Chapter 5: Tool Use, Chapter 8: Memory Management, Chapter",
+      "file": "38_chapter_4_reflection_chapter_5_tool_use_chapter_8_memory_man.md"
+    },
+    {
+      "index": 39,
+      "title": "Chapter 4: Reflection, Chapter 5: Tool Use, Chapter 8: Memory Management, Appendix",
+      "file": "39_chapter_4_reflection_chapter_5_tool_use_chapter_8_memory_man.md"
+    },
+    {
+      "index": 40,
+      "title": "Chapter 4: Reflection, Chapter 5: Tool Use, Chapter 7: Multi-Agent Collaboration,",
+      "file": "40_chapter_4_reflection_chapter_5_tool_use_chapter_7_multi_agen.md"
+    },
+    {
+      "index": 41,
+      "title": "Chapter 8: Memory Management, Chapter 12: Exception Handling and Recovery,",
+      "file": "41_chapter_8_memory_management_chapter_12_exception_handling_an.md"
+    },
+    {
+      "index": 42,
+      "title": "Chapter 13: Human-in-the-Loop, Chapter 15: Inter-Agent Communication (A2A), Chapter",
+      "file": "42_chapter_13_human_in_the_loop_chapter_15_inter_agent_communic.md"
+    },
+    {
+      "index": 43,
+      "title": "Chapter 4: Reflection, Chapter 5: Tool Use, Chapter 8: Memory Management, Chapter",
+      "file": "43_chapter_4_reflection_chapter_5_tool_use_chapter_8_memory_man.md"
+    },
+    {
+      "index": 44,
+      "title": "Chapter 4: Reflection, Chapter 5: Tool Use, Chapter 8: Memory Management, Appendix",
+      "file": "44_chapter_4_reflection_chapter_5_tool_use_chapter_8_memory_man.md"
+    }
+  ]
+}
